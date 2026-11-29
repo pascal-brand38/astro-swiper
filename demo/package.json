@@ -6,7 +6,6 @@
   },
   "scripts": {
     "preversion": "exit 1",
-
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
@@ -16,7 +15,7 @@
   },
   "dependencies": {
     "@playwright/test": "^1.61.1",
-    "astro": "^7.0.9",
+    "astro": "^7.4.13",
     "astro-swiper": "link:..\\packages\\astro-swiper"
   },
   "private": true
